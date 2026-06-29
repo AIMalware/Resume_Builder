@@ -9,11 +9,11 @@ const Hero = () => {
     const [menuOpen, setMenuOpen] = React.useState(false);
 
     const logos = [
-        'https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png',
-        'https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Microsoft_logo_%282012%29.svg/220px-Microsoft_logo_%282012%29.svg.png',
-        'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Apple_logo_grey.svg/195px-Apple_logo_grey.svg.png',
-        'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/150px-WhatsApp.svg.png',
-        'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Tesla_logo.png/200px-Tesla_logo.png',
+        '/logos/google.svg',
+        '/logos/microsoft.svg',
+        '/logos/amazon.svg',
+        '/logos/meta.svg',
+        '/logos/netflix.svg',
     ]
 
   return (

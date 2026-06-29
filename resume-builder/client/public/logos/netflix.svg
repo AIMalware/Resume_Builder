@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" role="img" aria-label="Netflix">
+  <rect width="200" height="60" rx="8" fill="#000"/>
+  <path fill="#E50914" d="M30 15v30h10V31l18 14v-30h-10v14l-18-14z"/>
+  <path fill="#E50914" d="M58 15v30h10V31l18 14v-30h-10v14l-18-14z"/>
+  <text x="90" y="36" font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#fff">Netflix</text>
+</svg>
